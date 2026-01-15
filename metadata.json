@@ -1,0 +1,5 @@
+{
+  "name": "E-Commerce Big Data Analytics Hub",
+  "description": "A scalable system for analyzing large-scale e-commerce transactions using simulated NoSQL document stores, featuring customer segmentation, market basket analysis, and AI-driven insights.",
+  "requestFramePermissions": []
+}
